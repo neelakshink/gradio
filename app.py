@@ -6,7 +6,7 @@ import pytesseract
 from pdfminer.high_level import extract_text as extract_pdf
 
 
-GEMINI_API_KEY = "AIzaSyBRRjHjOq2dEOrO-xYIzpvZ8rk5AXSBIWw"
+GEMINI_API_KEY = 
 
 
 BASE_PROMPT = "Explain this legal document in clear, simple language. Highlight key clauses like liability, confidentiality, and termination."
